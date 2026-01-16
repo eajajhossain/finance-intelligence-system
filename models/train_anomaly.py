@@ -19,7 +19,7 @@ X = df[FEATURE_COLS]
 mlflow.set_experiment("finance-anomaly-detection")
 
 with mlflow.start_run():
-    # Hyperparameters
+   
     contamination = 0.15
     n_estimators = 200
 
