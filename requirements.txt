@@ -1,0 +1,25 @@
+# Core
+python-dateutil
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+joblib
+
+# Visualization & App
+streamlit
+
+# File handling
+openpyxl
+
+# Logging & config
+pyyaml
+
+# PDF processing
+pdfplumber
+tabula-py
+
+# Image & OCR
+pytesseract
+Pillow

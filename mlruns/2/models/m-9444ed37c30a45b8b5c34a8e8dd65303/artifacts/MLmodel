@@ -1,0 +1,22 @@
+artifact_path: file:///C:/Users/eajaj/Downloads/finance-intelligence-system/mlruns/2/models/m-9444ed37c30a45b8b5c34a8e8dd65303/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-9444ed37c30a45b8b5c34a8e8dd65303
+model_size_bytes: 757435
+model_uuid: m-9444ed37c30a45b8b5c34a8e8dd65303
+prompts: null
+run_id: 6f6ef6fb005841b299fc6de75eeb790a
+utc_time_created: '2026-01-15 10:09:15.290200'
